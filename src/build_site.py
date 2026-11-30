@@ -17,6 +17,14 @@ def level(c):
     return " / ".join(l.upper() for l in c.get("requirementLevel", []))
 
 
+STANDARD_URLS = json.loads((ROOT / "schemas/related-standards.jsonld").read_text(encoding="utf-8"))
+
+
+def standard_link(name):
+    url = STANDARD_URLS.get(name)
+    return f"[{name}]({url})" if url else name
+
+
 def load(folder):
     items = {}
     for f in (ROOT / folder).glob("*.jsonld"):
@@ -79,7 +87,7 @@ def main():
             if "poorExample" in c:
                 lines += ['!!! failure "Poor"', "", f"    {c['poorExample']}", ""]
         if c.get("relatedStandard"):
-            lines += ["## Related standards", "", *(f"- {s}" for s in c["relatedStandard"]), ""]
+            lines += ["## Related standards", "", *(f"- {standard_link(s)}" for s in c["relatedStandard"]), ""]
         if c.get("sharesEvidenceWith"):
             lines += ["## Shares evidence with", "", *(f"- {link(s)}" for s in c["sharesEvidenceWith"]), ""]
         write(OUT / "criteria" / f"{slug(iri)}.md", lines)
