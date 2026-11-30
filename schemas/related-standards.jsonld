@@ -1,0 +1,13 @@
+{
+  "AI-readiness Criteria for Biomedical Data": "https://doi.org/10.1101/2024.10.23.619844",
+  "FAIR implementation": "https://www.go-fair.org/how-to-go-fair/fair-implementation-profile/",
+  "Identifiers.org": "https://identifiers.org/",
+  "MLCommons Croissant": "https://github.com/mlcommons/croissant",
+  "OpenAPI Specification": "https://github.com/openai/openai-openapi",
+  "RDA FAIR indicators": "https://www.rd-alliance.org/groups/fair-data-maturity-model-wg/outputs/fair-data-maturity-model-specification-and-guidelines/",
+  "RO-Crate": "https://www.researchobject.org/ro-crate/",
+  "W3C Data": "https://www.w3.org/TR/dwbp/",
+  "W3C DQV": "https://www.w3.org/TR/vocab-dqv/",
+  "W3C PROV-O": "https://www.w3.org/TR/prov-o/",
+  "QUDT": "https://www.qudt.org/doc/2025/01/DOC_SCHEMA-SHACL-QUDT.html"
+}
